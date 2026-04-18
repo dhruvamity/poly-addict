@@ -1,0 +1,3143 @@
+{
+  "strategy": "DYNAMIC_HEDGE_PANIC_5S",
+  "config": {
+    "maxLoss": 1,
+    "feeRate": 0,
+    "quoteStrategy": "DYNAMIC_HEDGE",
+    "yesTargetPrice": 0.48,
+    "noTargetPrice": 0.48,
+    "targetPairCost": 0.99,
+    "hedgeTimeoutMs": 5000
+  },
+  "marketsTested": 130,
+  "metrics": {
+    "netPnlPerShare": "-4.8000",
+    "totalHedges": 130,
+    "totalUnhedgedWins": 0,
+    "totalUnhedgedLosses": 0,
+    "totalExpired": 0,
+    "hedgeRate": "100.00%"
+  },
+  "results": [
+    {
+      "slug": "btc-updown-5m-1774866900",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774866918701,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.51,
+          "time": 1774866918861,
+          "reason": "HEDGE_SECURED"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": 0.010000000000000009,
+      "volume": 0.99,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774867200",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774867146818,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.57,
+          "time": 1774867152340,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.04999999999999982,
+      "volume": 1.0499999999999998,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774867500",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774867485452,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.52,
+          "time": 1774867491740,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": 0,
+      "volume": 1,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774867800",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774867755114,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.53,
+          "time": 1774867760398,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.010000000000000009,
+      "volume": 1.01,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774868100",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774868050304,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.52,
+          "time": 1774868056268,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": 0,
+      "volume": 1,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774868700",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774868562665,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.51,
+          "time": 1774868563133,
+          "reason": "HEDGE_SECURED"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": 0.010000000000000009,
+      "volume": 0.99,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774869000",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774868960163,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.57,
+          "time": 1774868967708,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.04999999999999982,
+      "volume": 1.0499999999999998,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774869300",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774869275914,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.56,
+          "time": 1774869281170,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.040000000000000036,
+      "volume": 1.04,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774869600",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774869564557,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.53,
+          "time": 1774869570630,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.010000000000000009,
+      "volume": 1.01,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774876800",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774876772740,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.54,
+          "time": 1774876777916,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.020000000000000018,
+      "volume": 1.02,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774877100",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774877043310,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.59,
+          "time": 1774877048425,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.06999999999999984,
+      "volume": 1.0699999999999998,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774877700",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774877708533,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.57,
+          "time": 1774877713620,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.04999999999999982,
+      "volume": 1.0499999999999998,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774878300",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774878310616,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.83,
+          "time": 1774878315720,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.31000000000000005,
+      "volume": 1.31,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774878600",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774878554750,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.52,
+          "time": 1774878563536,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": 0,
+      "volume": 1,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774878900",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774878600779,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.55,
+          "time": 1774878605967,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.030000000000000027,
+      "volume": 1.03,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774879800",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774879619421,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.53,
+          "time": 1774879625202,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.010000000000000009,
+      "volume": 1.01,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774880400",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774880257722,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.52,
+          "time": 1774880266055,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": 0,
+      "volume": 1,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774880700",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774880680295,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.59,
+          "time": 1774880685901,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.06999999999999984,
+      "volume": 1.0699999999999998,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774881000",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774880946426,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.55,
+          "time": 1774880953386,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.030000000000000027,
+      "volume": 1.03,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774881600",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774881611755,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.6,
+          "time": 1774881616770,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.08000000000000007,
+      "volume": 1.08,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774882200",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774882218521,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.51,
+          "time": 1774882218815,
+          "reason": "HEDGE_SECURED"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": 0.010000000000000009,
+      "volume": 0.99,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774882500",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774882449506,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.51,
+          "time": 1774882454282,
+          "reason": "HEDGE_SECURED"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": 0.010000000000000009,
+      "volume": 0.99,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774883100",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774883107726,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.51,
+          "time": 1774883110469,
+          "reason": "HEDGE_SECURED"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": 0.010000000000000009,
+      "volume": 0.99,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774883700",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774883714526,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.51,
+          "time": 1774883715672,
+          "reason": "HEDGE_SECURED"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": 0.010000000000000009,
+      "volume": 0.99,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774884000",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774883998945,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.52,
+          "time": 1774884003983,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": 0,
+      "volume": 1,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774884600",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774884613480,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.64,
+          "time": 1774884618576,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.1200000000000001,
+      "volume": 1.12,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774885200",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774884884380,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.52,
+          "time": 1774884903237,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": 0,
+      "volume": 1,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774885500",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774885463793,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.54,
+          "time": 1774885468811,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.020000000000000018,
+      "volume": 1.02,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774886100",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774886049051,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.52,
+          "time": 1774886054243,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": 0,
+      "volume": 1,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774886700",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774886717145,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.73,
+          "time": 1774886722165,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.20999999999999996,
+      "volume": 1.21,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774887300",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774887323709,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.56,
+          "time": 1774887328876,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.040000000000000036,
+      "volume": 1.04,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774887600",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774887592019,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.51,
+          "time": 1774887593761,
+          "reason": "HEDGE_SECURED"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": 0.010000000000000009,
+      "volume": 0.99,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774887900",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774887882296,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.53,
+          "time": 1774887888270,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.010000000000000009,
+      "volume": 1.01,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774888200",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774887926793,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.5,
+          "time": 1774887932773,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": 0.020000000000000018,
+      "volume": 0.98,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774888800",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774888774721,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.52,
+          "time": 1774888780401,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": 0,
+      "volume": 1,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774889100",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774889048157,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.53,
+          "time": 1774889054187,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.010000000000000009,
+      "volume": 1.01,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774889400",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774889384906,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.51,
+          "time": 1774889386122,
+          "reason": "HEDGE_SECURED"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": 0.010000000000000009,
+      "volume": 0.99,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774889700",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774889651154,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.53,
+          "time": 1774889657406,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.010000000000000009,
+      "volume": 1.01,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774890000",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774889989755,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.52,
+          "time": 1774889995013,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": 0,
+      "volume": 1,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774890600",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774890613999,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.57,
+          "time": 1774890619104,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.04999999999999982,
+      "volume": 1.0499999999999998,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774890900",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774890849108,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.53,
+          "time": 1774890856104,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.010000000000000009,
+      "volume": 1.01,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774891500",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774891510170,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.51,
+          "time": 1774891511422,
+          "reason": "HEDGE_SECURED"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": 0.010000000000000009,
+      "volume": 0.99,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774891800",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774891751628,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.56,
+          "time": 1774891756907,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.040000000000000036,
+      "volume": 1.04,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774892400",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774892414571,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.64,
+          "time": 1774892419593,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.1200000000000001,
+      "volume": 1.12,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774893000",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774893014543,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.65,
+          "time": 1774893019600,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.1299999999999999,
+      "volume": 1.13,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774893300",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774893246569,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.55,
+          "time": 1774893252223,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.030000000000000027,
+      "volume": 1.03,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774893600",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774893550832,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.53,
+          "time": 1774893556047,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.010000000000000009,
+      "volume": 1.01,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774893900",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774893848850,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.53,
+          "time": 1774893855872,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.010000000000000009,
+      "volume": 1.01,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774894200",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774894162487,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.54,
+          "time": 1774894168202,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.020000000000000018,
+      "volume": 1.02,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774894500",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774894454440,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.54,
+          "time": 1774894460105,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.020000000000000018,
+      "volume": 1.02,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774895100",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774895114618,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.56,
+          "time": 1774895119630,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.040000000000000036,
+      "volume": 1.04,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774895400",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774895347046,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.54,
+          "time": 1774895352869,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.020000000000000018,
+      "volume": 1.02,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774895700",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774895652412,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.53,
+          "time": 1774895658257,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.010000000000000009,
+      "volume": 1.01,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774896000",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774895987306,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.52,
+          "time": 1774895992767,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": 0,
+      "volume": 1,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774896300",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774896250677,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.52,
+          "time": 1774896257742,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": 0,
+      "volume": 1,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774896900",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774896915263,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.61,
+          "time": 1774896920360,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.08999999999999986,
+      "volume": 1.0899999999999999,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774897500",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774897515921,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.64,
+          "time": 1774897520955,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.1200000000000001,
+      "volume": 1.12,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774897800",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774897749496,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.54,
+          "time": 1774897754593,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.020000000000000018,
+      "volume": 1.02,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774898400",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774898415196,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.57,
+          "time": 1774898420345,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.04999999999999982,
+      "volume": 1.0499999999999998,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774899000",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774899015416,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.55,
+          "time": 1774899020470,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.030000000000000027,
+      "volume": 1.03,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774899300",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774899254542,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.54,
+          "time": 1774899260774,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.020000000000000018,
+      "volume": 1.02,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774899600",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774899552554,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.54,
+          "time": 1774899557718,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.020000000000000018,
+      "volume": 1.02,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774899900",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774899851296,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.5,
+          "time": 1774899858498,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": 0.020000000000000018,
+      "volume": 0.98,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774900200",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774900156137,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.55,
+          "time": 1774900161307,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.030000000000000027,
+      "volume": 1.03,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774900800",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774900815573,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.6,
+          "time": 1774900820602,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.08000000000000007,
+      "volume": 1.08,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774901400",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774901415855,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.57,
+          "time": 1774901420922,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.04999999999999982,
+      "volume": 1.0499999999999998,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774901700",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774901692004,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.51,
+          "time": 1774901694790,
+          "reason": "HEDGE_SECURED"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": 0.010000000000000009,
+      "volume": 0.99,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774902000",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774901959222,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.54,
+          "time": 1774901966337,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.020000000000000018,
+      "volume": 1.02,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774902300",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774902247636,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.54,
+          "time": 1774902253033,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.020000000000000018,
+      "volume": 1.02,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774902900",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774902915912,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.52,
+          "time": 1774902920935,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": 0,
+      "volume": 1,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774903200",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774903174227,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.53,
+          "time": 1774903181075,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.010000000000000009,
+      "volume": 1.01,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774903800",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774903812485,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.6,
+          "time": 1774903817545,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.08000000000000007,
+      "volume": 1.08,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774904100",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774904100649,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.51,
+          "time": 1774904103982,
+          "reason": "HEDGE_SECURED"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": 0.010000000000000009,
+      "volume": 0.99,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774904700",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774904715986,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.51,
+          "time": 1774904720488,
+          "reason": "HEDGE_SECURED"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": 0.010000000000000009,
+      "volume": 0.99,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774905300",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774905316291,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.52,
+          "time": 1774905321314,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": 0,
+      "volume": 1,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774905600",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774905548354,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.5,
+          "time": 1774905554653,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": 0.020000000000000018,
+      "volume": 0.98,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774906200",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774906217989,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.58,
+          "time": 1774906223012,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.06000000000000005,
+      "volume": 1.06,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774906500",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774906452602,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.54,
+          "time": 1774906457759,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.020000000000000018,
+      "volume": 1.02,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774907100",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774907112660,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.57,
+          "time": 1774907117681,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.04999999999999982,
+      "volume": 1.0499999999999998,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774907400",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774907353338,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.54,
+          "time": 1774907359698,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.020000000000000018,
+      "volume": 1.02,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774908000",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774908016853,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.6,
+          "time": 1774908021924,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.08000000000000007,
+      "volume": 1.08,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774908300",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774908251886,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.53,
+          "time": 1774908258532,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.010000000000000009,
+      "volume": 1.01,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774908900",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774908916950,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.66,
+          "time": 1774908922026,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.14000000000000012,
+      "volume": 1.1400000000000001,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774909500",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774909517262,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.82,
+          "time": 1774909522352,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.2999999999999998,
+      "volume": 1.2999999999999998,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774909800",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774909741548,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.53,
+          "time": 1774909750895,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.010000000000000009,
+      "volume": 1.01,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774910100",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774910098242,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.51,
+          "time": 1774910100940,
+          "reason": "HEDGE_SECURED"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": 0.010000000000000009,
+      "volume": 0.99,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774910700",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774910713063,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.6,
+          "time": 1774910718219,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.08000000000000007,
+      "volume": 1.08,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774911000",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774910994004,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.54,
+          "time": 1774910999024,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.020000000000000018,
+      "volume": 1.02,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774911600",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774911611793,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.67,
+          "time": 1774911616824,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.1499999999999999,
+      "volume": 1.15,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774911900",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774911843133,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.53,
+          "time": 1774911852215,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.010000000000000009,
+      "volume": 1.01,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774912500",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774912516230,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.56,
+          "time": 1774912521266,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.040000000000000036,
+      "volume": 1.04,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774912800",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774912748108,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.54,
+          "time": 1774912753333,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.020000000000000018,
+      "volume": 1.02,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774913400",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774913414201,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.55,
+          "time": 1774913419411,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.030000000000000027,
+      "volume": 1.03,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774913700",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774913653691,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.54,
+          "time": 1774913660913,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.020000000000000018,
+      "volume": 1.02,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774914000",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774913950150,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.55,
+          "time": 1774913956693,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.030000000000000027,
+      "volume": 1.03,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774914300",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774914283193,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.53,
+          "time": 1774914288857,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.010000000000000009,
+      "volume": 1.01,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774914600",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774914574912,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.51,
+          "time": 1774914577511,
+          "reason": "HEDGE_SECURED"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": 0.010000000000000009,
+      "volume": 0.99,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774914900",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774914893165,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.51,
+          "time": 1774914896802,
+          "reason": "HEDGE_SECURED"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": 0.010000000000000009,
+      "volume": 0.99,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774915500",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774915509647,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.65,
+          "time": 1774915514795,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.1299999999999999,
+      "volume": 1.13,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774915800",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774915741777,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.65,
+          "time": 1774915747564,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.1299999999999999,
+      "volume": 1.13,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774916400",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774916410084,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.65,
+          "time": 1774916415105,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.1299999999999999,
+      "volume": 1.13,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774917000",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774917014232,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.66,
+          "time": 1774917019807,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.14000000000000012,
+      "volume": 1.1400000000000001,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774917300",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774917260258,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.55,
+          "time": 1774917271162,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.030000000000000027,
+      "volume": 1.03,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774917600",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774917543399,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.55,
+          "time": 1774917548965,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.030000000000000027,
+      "volume": 1.03,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774917900",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774917848489,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.54,
+          "time": 1774917856381,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.020000000000000018,
+      "volume": 1.02,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774918200",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774918143078,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.6,
+          "time": 1774918148895,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.08000000000000007,
+      "volume": 1.08,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774918800",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774918806952,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.61,
+          "time": 1774918812184,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.08999999999999986,
+      "volume": 1.0899999999999999,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774919100",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774919048307,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.55,
+          "time": 1774919053943,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.030000000000000027,
+      "volume": 1.03,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774919400",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774919348111,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.54,
+          "time": 1774919353843,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.020000000000000018,
+      "volume": 1.02,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774919700",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774919650946,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.52,
+          "time": 1774919656064,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": 0,
+      "volume": 1,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774920300",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774920306631,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.65,
+          "time": 1774920311638,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.1299999999999999,
+      "volume": 1.13,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774920600",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774920550830,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.54,
+          "time": 1774920556542,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.020000000000000018,
+      "volume": 1.02,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774920900",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774920844853,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.55,
+          "time": 1774920851160,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.030000000000000027,
+      "volume": 1.03,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774921200",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774921148111,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.53,
+          "time": 1774921156690,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.010000000000000009,
+      "volume": 1.01,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774921800",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774921806818,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.62,
+          "time": 1774921811848,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.10000000000000009,
+      "volume": 1.1,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774922100",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774922048299,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.54,
+          "time": 1774922053330,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.020000000000000018,
+      "volume": 1.02,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774922400",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774922391590,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.52,
+          "time": 1774922396758,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": 0,
+      "volume": 1,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774922700",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774922650650,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.51,
+          "time": 1774922654119,
+          "reason": "HEDGE_SECURED"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": 0.010000000000000009,
+      "volume": 0.99,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774923300",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774923307527,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.79,
+          "time": 1774923312561,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.27,
+      "volume": 1.27,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774923600",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774923550704,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.53,
+          "time": 1774923556252,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.010000000000000009,
+      "volume": 1.01,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774924200",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774924207190,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.51,
+          "time": 1774924210207,
+          "reason": "HEDGE_SECURED"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": 0.010000000000000009,
+      "volume": 0.99,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774924500",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774924454105,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.53,
+          "time": 1774924459870,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.010000000000000009,
+      "volume": 1.01,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774925100",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774925107500,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.51,
+          "time": 1774925110467,
+          "reason": "HEDGE_SECURED"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": 0.010000000000000009,
+      "volume": 0.99,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774925400",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774925347314,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.53,
+          "time": 1774925353268,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.010000000000000009,
+      "volume": 1.01,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774925700",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774925655936,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.51,
+          "time": 1774925659326,
+          "reason": "HEDGE_SECURED"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": 0.010000000000000009,
+      "volume": 0.99,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774926300",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774926307491,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.51,
+          "time": 1774926311538,
+          "reason": "HEDGE_SECURED"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": 0.010000000000000009,
+      "volume": 0.99,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774926600",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774926597583,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.51,
+          "time": 1774926600813,
+          "reason": "HEDGE_SECURED"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": 0.010000000000000009,
+      "volume": 0.99,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774927200",
+      "trades": [
+        {
+          "side": "YES",
+          "price": 0.48,
+          "time": 1774927207660,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "NO",
+          "price": 0.56,
+          "time": 1774927212704,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.040000000000000036,
+      "volume": 1.04,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774927500",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774927485239,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.54,
+          "time": 1774927490579,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.020000000000000018,
+      "volume": 1.02,
+      "outcome": "HEDGED"
+    },
+    {
+      "slug": "btc-updown-5m-1774927800",
+      "trades": [
+        {
+          "side": "NO",
+          "price": 0.48,
+          "time": 1774927800825,
+          "reason": "LEG_IN"
+        },
+        {
+          "side": "YES",
+          "price": 0.59,
+          "time": 1774927805835,
+          "reason": "PANIC_HEDGE_TIMEOUT"
+        }
+      ],
+      "positions": {
+        "yesFilled": true,
+        "noFilled": true
+      },
+      "pnl": -0.06999999999999984,
+      "volume": 1.0699999999999998,
+      "outcome": "HEDGED"
+    }
+  ]
+}

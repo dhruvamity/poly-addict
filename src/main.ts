@@ -224,6 +224,13 @@ async function main() {
         strategy = new Btc5mFixedHedgeStrategy(args);
     } else if (args.strategy === 'usa-session') {
         strategy = new Btc15mExtremeMeanReversionStrategy(args);
+    } else if (args.strategy === 'fok-arbitrage') {
+        // [NEW] Dynamically import to ensure compilation loads correctly
+        const mod = require('./strategies/Btc5mFokArbitrageTaker.js');
+        strategy = new mod.Btc5mFokArbitrageTaker(args);
+    } else if (args.strategy === 'wide-maker') {
+        const mod = require('./strategies/Btc5mMarketMakerStrategy.js');
+        strategy = new mod.Btc5mMarketMakerStrategy(args);
     } else {
         strategy = new Generic15mDipArbStrategy(args);
     }
