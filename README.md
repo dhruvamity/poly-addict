@@ -38,7 +38,7 @@ Zero-Exposure, Zero-Directional Risk cross-spread Market Taker. It relies heavil
 
 **• Paper Trading Equivalent:**  
 Utilizes the multiplexer to simulate WebSocket triggers:
-`pm2 start ecosystem.paper.config.js --only "Paper_Taker_Arbitrage"`
+`pm2 start ecosystem.paper.config.cjs --only "Paper_Taker_Arbitrage"`
 
 **• Backtest Command:**  
 `node dist/backtesting/matrix_runner.js` *(Targeting TIME_WEIGHTED sweeps)*
@@ -61,7 +61,7 @@ Protective Defensive Maker. In 5 minute markets, tight Limit posting acts as tox
 `pm2 start dist/main.js --name "Live_Wide_Maker" -- --strategy wide-maker`
 
 **• Paper Trading Equivalent:**  
-`pm2 start ecosystem.paper.config.js --only "Paper_Maker_Wide25"`
+`pm2 start ecosystem.paper.config.cjs --only "Paper_Maker_Wide25"`
 
 ---
 
@@ -181,11 +181,21 @@ Tuned explicitly for the intense volume profiles representing the 09:30 EST USA 
 
 ## 🏗️ Managing PM2
 
-### Multi-Gridding the Paper Engine
-You can dynamically execute multiple theoretical algorithms natively side-by-side using the core unified ecosystem file. It executes generic PM2 threads targeting explicitly registered paper structures against live sockets:
+### 💸 Simulating Core Paper Trading 
+We built an explicit PM2 `ecosystem.paper.config.cjs` to continuously multiplex distinct algorithms across live websockets indefinitely, calculating $ execution bounds without burning Live API tokens.
+You can rapidly boot multiple generic strategies evaluating simultaneously:
+
 ```bash
-npm run build
-pm2 start ecosystem.paper.config.js
+# Launch simultaneous Arbitrage Taker AND Maker Paper grids
+pm2 start ecosystem.paper.config.cjs
+
+# Check simultaneous evaluation logs
+pm2 logs
+```
+
+To run a singular parameter script isolated manually:
+```bash
+node dist/paper_trading/multi_paper_trader.js "FOK_ARBITRAGE"
 ```
 
 ### Full Standalone Dashboard Monitoring
